@@ -4,10 +4,10 @@ GrandStay is a premium, responsive hotel management demonstration with two porta
 
 ## Live view
 
-After publishing with GitHub Pages, open:
+https://kawsarmoral.github.io/Hotel-Management-System/
 
-`https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/`
-
+Special Note: 1.Please note that these credentials are for the admin and hotel management portal only 
+              2.They are not for general users or
 ## Demo admin login
 
 | Portal | Username | Password |
@@ -120,9 +120,9 @@ The admin username and password are included in client-side JavaScript. Anyone c
 
 ## Developer
 
-- Developer: **[Your Name]**
-- GitHub: **[Your GitHub Profile]**
-- Email: **[Your Email Address]**
+- Developer: Kawsar Moral
+- GitHub:  https://github.com/kawsarmoral
+- Email: kawsherahammad55@gmail.com
 
 ## License
 

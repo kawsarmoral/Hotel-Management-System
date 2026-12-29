@@ -6,8 +6,12 @@ GrandStay is a premium, responsive hotel management demonstration with two porta
 
 https://kawsarmoral.github.io/Hotel-Management-System/
 
-Special Note: 1.Please note that these credentials are for the admin and hotel management portal only 
-              2.They are not for general users or
+Special Note: 
+
+                1.Please note that these credentials are for the admin and hotel management portal only 
+
+                2.They are not for general users or
+              
 ## Demo admin login
 
 | Portal | Username | Password |

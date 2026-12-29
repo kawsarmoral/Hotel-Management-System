@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101a22">
+  <title>GrandStay — Hotel Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><span>GRANDSTAY</span><span>AN INTERNATIONAL HOTEL EXPERIENCE</span><span id="todayLabel"></span></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="GrandStay home"><span class="brand-mark">G</span><span>grandstay<small>HOTELS & RESORTS</small></span></a>
+    <nav><a href="#stays">Our stays</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
+    <div class="header-actions"><button class="text-button" id="manageBtn">Hotel management</button><a class="button button-dark" href="#stays">Explore rooms <span>↗</span></a></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main id="customerView">
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow light">A WORLD OF QUIET LUXURY</p>
+        <h1>Stay somewhere<br><em>extraordinary.</em></h1>
+        <p class="hero-sub">Thoughtful spaces. Unforgettable moments.<br>Discover your next remarkable stay.</p>
+        <a class="button button-light" href="#stays">Discover our rooms <span>↗</span></a>
+      </div>
+      <div class="hero-note"><span>01 / 04</span><span class="line"></span><span>THE GRAND COLLECTION</span></div>
+    </section>
+
+    <section class="booking-wrap" aria-label="Find a room">
+      <form class="booking-bar" id="searchForm">
+        <label><span>DESTINATION</span><input id="destination" placeholder="City or hotel" value="Anywhere"></label>
+        <label><span>CHECK IN</span><input id="checkIn" type="date" required></label>
+        <label><span>CHECK OUT</span><input id="checkOut" type="date" required></label>
+        <label><span>GUESTS</span><select id="guests"><option>1 Guest</option><option selected>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5+ Guests</option></select></label>
+        <button class="button button-gold" type="submit">Find a stay <span>↗</span></button>
+      </form>
+    </section>
+
+    <section class="section intro" id="experience">
+      <div><p class="eyebrow">THE ART OF HOSPITALITY</p><h2>More than a place<br>to <em>rest.</em></h2></div>
+      <p class="intro-text">From considered design to the smallest personal touches, GrandStay brings together welcoming spaces and thoughtful service for journeys worth remembering.</p>
+    </section>
+
+    <section class="section stays" id="stays">
+      <div class="section-heading"><div><p class="eyebrow">HANDPICKED FOR YOU</p><h2>Find your <em>perfect stay.</em></h2></div><span class="muted" id="roomCount">CURATED COLLECTION</span></div>
+      <div class="room-grid" id="roomGrid"></div>
+    </section>
+
+    <section class="feature-band" id="about"><div><p class="eyebrow light">THE GRANDSTAY DIFFERENCE</p><h2>Every detail,<br><em>beautifully considered.</em></h2><p>Designed for the way the world travels today.</p></div><div class="feature-list"><div><b>01</b><span>Considered comfort</span></div><div><b>02</b><span>Personal hospitality</span></div><div><b>03</b><span>Memorable destinations</span></div></div></section>
+
+    <section class="section booking-lookup">
+      <div><p class="eyebrow">YOUR JOURNEY, AT A GLANCE</p><h2>Find your <em>reservation.</em></h2><p class="muted">Enter the booking reference provided after your request.</p></div>
+      <form id="lookupForm"><input id="bookingRef" placeholder="e.g. GS-123456" required><button class="button button-dark">Check booking</button></form>
+      <div id="lookupResult" class="lookup-result" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <main id="adminView" class="admin-shell hidden">
+    <section id="loginPanel" class="login-panel">
+      <div class="login-art"><p class="eyebrow light">GRANDSTAY • MANAGEMENT</p><h2>Hospitality,<br><em>in harmony.</em></h2><p>One place to oversee every detail of the guest experience.</p></div>
+      <form id="loginForm" class="login-card"><p class="eyebrow">SECURE-LOOKING DEMO ACCESS</p><h2>Welcome back.</h2><p class="muted">Sign in to the hotel management portal.</p><label>Admin username<input id="adminUser" autocomplete="username" required placeholder="Enter admin username"></label><label>Admin password<input id="adminPass" type="password" autocomplete="current-password" required placeholder="Enter admin password"></label><p id="loginError" class="error" aria-live="polite"></p><button class="button button-gold full">Sign in to portal <span>↗</span></button><p class="login-warning">Demo only: credentials are stored in frontend code and are not secure authentication.</p></form>
+    </section>
+    <section id="dashboardPanel" class="dashboard hidden">
+      <aside class="sidebar"><a class="brand side-brand" href="#"><span class="brand-mark">G</span><span>grandstay<small>MANAGEMENT</small></span></a><p class="side-label">WORKSPACE</p><button class="side-link active" data-tab="overview">▦ <span>Overview</span></button><button class="side-link" data-tab="rooms">▤ <span>Room inventory</span></button><button class="side-link" data-tab="bookings">▣ <span>Reservations</span></button><button class="side-link" data-tab="guests">♙ <span>Guest directory</span></button><button class="side-link" data-tab="tools">⚙ <span>Data & tools</span></button><div class="sidebar-bottom"><span class="avatar">A</span><span>Administrator<small>Demo account</small></span><button id="logoutBtn" title="Log out">↗</button></div></aside>
+      <div class="dash-main"><header class="dash-top"><div><p class="eyebrow">HOTEL MANAGEMENT PORTAL</p><h1 id="dashTitle">Overview</h1></div><div class="dash-top-right"><span class="status-dot"></span><span>Local demo workspace</span><button class="button button-outline" id="backCustomer">Customer view</button></div></header><div id="dashContent"></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">G</span><span>grandstay<small>HOTELS & RESORTS</small></span></a><span>© <span id="year"></span> GRANDSTAY. DEMONSTRATION PROJECT.</span><span>CRAFTED FOR BETTER STAYS.</span></footer>
+
+  <dialog id="bookingDialog"><form id="bookingForm" method="dialog" class="dialog-card"><button type="button" class="dialog-close" id="closeDialog">×</button><p class="eyebrow">RESERVATION REQUEST</p><h2 id="bookingRoomTitle">Reserve your stay</h2><p class="muted" id="bookingRoomMeta"></p><input type="hidden" id="selectedRoom"><label>Full name<input id="guestName" required placeholder="Your name"></label><label>Email address<input id="guestEmail" type="email" required placeholder="you@example.com"></label><label>Phone number<input id="guestPhone" required placeholder="+880..."></label><div class="form-row"><label>Check-in<input id="bookIn" type="date" required></label><label>Check-out<input id="bookOut" type="date" required></label></div><label>Number of guests<select id="bookGuests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label><p class="muted small">This creates a local demo booking request. No payment is processed.</p><button class="button button-gold full">Submit booking request</button></form></dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

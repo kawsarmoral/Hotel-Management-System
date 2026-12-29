@@ -1,0 +1,1 @@
+GrandStay is a premium, responsive hotel management demo with a public room discovery and booking portal plus an admin dashboard for rooms, reservations, guests and JSON backups. Built with HTML, CSS and JavaScript for GitHub Pages, using browser LocalStorage—no backend or hosting setup required.
